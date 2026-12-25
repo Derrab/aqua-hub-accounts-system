@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AQUAHUB – Accounting made simple</title>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700&family=Instrument+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="wrap">
+<nav class="glass"><div class="brand"><i></i>AQUAHUB</div>
+<div class="links"><a href="#top">Home</a><a href="#services">Services</a><a href="#why">Why us</a><a href="#portal">Client portal</a><a href="#consult">Contact</a></div>
+<a class="tel" href="tel:+254700701937">+254 700 701 937</a><button class="btn ghost" id="theme" aria-label="Switch light or dark theme">Theme</button><a class="btn" href="#consult">Book a consultation</a></nav>
+<section class="hero" id="top">
+<div>
+<h1>Smart accounting and tax support for Kenyan businesses</h1>
+<p>Tax returns, bookkeeping, VAT, payroll, business advice and cloud accounting support, all in one place. Try the payroll calculator, then open the client portal below.</p>
+<p><a class="btn" href="#consult">Book a consultation</a> <a class="btn out" href="#services">View our services</a></p>
+<div class="chips"><span>🌿 Paperless by default</span><span>🛡️ KRA registered tax agents</span><span>📈 ICPAK member firm</span></div>
+</div>
+<div class="card" id="calc">
+<div class="seg" role="group" aria-label="Calculator type"><button aria-pressed="true" data-c="paye">Payroll (PAYE)</button><button aria-pressed="false" data-c="vat">VAT</button></div>
+<div id="c-paye">
+<label for="gross">Monthly gross salary (KSh)</label><input id="gross" type="number" inputmode="numeric" value="120000" min="0">
+<div class="res" id="payeOut"></div>
+<p class="note">Rates are set as editable constants in the code. Check them against current KRA, NSSF, SHIF and Housing Levy rules before you rely on them.</p>
+</div>
+<div id="c-vat" hidden>
+<label for="vatAmt">Amount (KSh)</label><input id="vatAmt" type="number" inputmode="numeric" value="10000" min="0">
+<label for="vatMode">What does this amount include?</label>
+<select id="vatMode"><option value="add">It excludes VAT – add 16%</option><option value="ext">It includes VAT – take out 16%</option></select>
+<div class="res" id="vatOut"></div>
+</div>
+</div>
+</section>
+<section class="sec" id="services"><h2>Our accounting services</h2><div class="svc"><div class="card"><span class="ic">🧾</span><h3>Tax Returns</h3><p>Individual, company and trust returns.</p></div><div class="card"><span class="ic">📒</span><h3>Business Accounting</h3><p>Organised books that stay compliant.</p></div><div class="card"><span class="ic">📚</span><h3>Bookkeeping</h3><p>Clean records that save you time.</p></div><div class="card"><span class="ic">🧮</span><h3>VAT and Withholding</h3><p>Accurate filing on time, every time.</p></div><div class="card"><span class="ic">💼</span><h3>Payroll Services</h3><p>PAYE, NSSF, SHIF and payslips.</p></div><div class="card"><span class="ic">📊</span><h3>Financial Statements</h3><p>Profit and loss, balance sheets.</p></div><div class="card"><span class="ic">💡</span><h3>Business Advisory</h3><p>Plans that help your business grow.</p></div><div class="card"><span class="ic">☁️</span><h3>Cloud Accounting</h3><p>QuickBooks, Xero and Zoho setup.</p></div><div class="card"><span class="ic">🌱</span><h3>Tax Planning</h3><p>Smart ways to legally lower tax.</p></div></div></section>
+<section class="sec" id="why"><h2>Why businesses choose us</h2><div class="why"><div class="card"><span class="ic">🛡️</span>Registered tax agents</div><div class="card"><span class="ic">💬</span>Clear advice</div><div class="card"><span class="ic">☁️</span>Cloud accounting experts</div><div class="card"><span class="ic">🏪</span>Small business specialists</div><div class="card"><span class="ic">🏷️</span>Transparent pricing</div><div class="card"><span class="ic">⏰</span>Reliable deadlines</div><div class="card"><span class="ic">🤝</span>Long-term support</div></div></section>
+<section class="sec" id="consult"><div class="card consult"><div class="scene"><h3>Why book with us</h3><ul><li>Experienced tax professionals</li><li>Upfront, transparent pricing</li><li>Cloud accounting specialists</li><li>Supporting Kenyan businesses</li></ul>
+<svg viewBox="0 0 400 120" preserveAspectRatio="none" aria-hidden="true"><path d="M0 80 Q70 20 140 70 T280 60 T400 40 V120 H0Z" fill="#2f7d4f" opacity=".7"/><path d="M0 100 Q90 50 180 95 T400 80 V120 H0Z" fill="#0f3d2e"/></svg></div>
+<div class="cform"><h2>Need help with tax, VAT or business accounts?</h2><p class="note">Book a consultation and we will make accounting simple.</p>
+<div class="row"><div><label for="cN">Name</label><input id="cN"></div><div><label for="cP">Phone</label><input id="cP" type="tel"></div></div>
+<div class="row"><div><label for="cB">Business type</label><select id="cB"><option>Sole trader</option><option>Limited company</option><option>Partnership</option><option>NGO or group</option></select></div><div><label for="cS">Service needed</label><select id="cS"><option>Tax returns</option><option>Bookkeeping</option><option>VAT and payroll</option><option>Advisory</option></select></div></div>
+<div class="row"><div><label for="cT">Town</label><input id="cT" value="Nairobi"></div><div><label for="cD">Preferred appointment time</label><input id="cD" type="datetime-local"></div></div>
+<p><button class="btn" id="cGo">Book a consultation</button> <a class="btn out wa-link" href="https://wa.me/254700701937" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a></p></div></div></section>
+<section class="sec"><h2>Trusted by Kenyan businesses</h2><div class="grid"><div class="card quote"><p>⭐⭐⭐⭐⭐</p><p>AQUA HUB made our books easy. Proactive, professional and always there when we need them.</p><small>James T., Director, Construction Co.</small></div><div class="card quote"><p>⭐⭐⭐⭐⭐</p><p>Our VAT returns are always on time and accurate. Highly recommended.</p><small>Sarah M., Owner, Retail Store</small></div><div class="card quote"><p>⭐⭐⭐⭐⭐</p><p>Great team and clear advice. Our accounts have never been in better shape.</p><small>Michael R., Managing Director</small></div><div class="card quote"><p>We work with leading cloud accounting software</p><p><b>QuickBooks · Xero · Zoho Books</b></p><small>Sample reviews shown for the design.</small></div></div></section>
+<section class="sec"><h2>How it works</h2><div class="steps"><div class="card"><b>1</b><h3>Enquire</h3><p class="note">Get in touch with us today.</p></div><div class="card"><b>2</b><h3>Review your needs</h3><p class="note">We learn about your business and goals.</p></div><div class="card"><b>3</b><h3>Prepare a clear plan</h3><p class="note">We create a plan tailored to you.</p></div><div class="card"><b>4</b><h3>Complete the work</h3><p class="note">We handle the details with accuracy.</p></div><div class="card"><b>5</b><h3>Ongoing support</h3><p class="note">We are here for you all year.</p></div></div></section>
+
+<section id="portal">
+<h2>Client and admin portal</h2>
+<p class="note">Demo data only. Nothing here is saved or sent anywhere. See the notes at the bottom for what a live version needs.</p>
+
+<div class="card" id="login">
+<h3>Sign in securely</h3>
+<div class="row"><div><label for="em">Email</label><input id="em" type="email" value="derrab@254traders.co.ke"></div><div><label for="pw">Password</label><input id="pw" type="password" value="demo-password"></div></div>
+<label for="otp">6-digit code from your phone</label><input id="otp" inputmode="numeric" maxlength="6" value="123456" style="max-width:200px">
+<p><button class="btn" id="signin">Sign in</button></p>
+</div>
+
+<div id="app" hidden>
+<div class="tabs" role="tablist" id="tabs"></div>
+
+<div data-p="dash">
+<div class="grid" id="kpis"></div>
+<div class="card" style="margin-top:14px"><h3>Money received, last 6 months (KSh)</h3><div id="chart"></div></div>
+</div>
+
+<div data-p="inv" hidden>
+<div class="card"><h3>New invoice</h3>
+<div class="row"><div><label for="iCl">Client</label><select id="iCl"></select></div><div><label for="iAmt">Amount before VAT (KSh)</label><input id="iAmt" type="number" value="25000" min="0"></div></div>
+<label for="iDs">Description</label><input id="iDs" value="Monthly bookkeeping – November">
+<label><input type="checkbox" id="iVat" checked style="width:auto"> Add 16% VAT</label>
+<p><button class="btn" id="mkInv">Create invoice</button></p></div>
+<div class="card scroll" style="margin-top:14px"><table><thead><tr><th>No.</th><th>Client</th><th>Total</th><th>Status</th><th></th></tr></thead><tbody id="invT"></tbody></table></div>
+</div>
+
+<div data-p="pay" hidden>
+<div class="card"><h3>Pay with M-Pesa</h3>
+<div class="row"><div><label for="pInv">Invoice</label><select id="pInv"></select></div><div><label for="pPh">M-Pesa phone number</label><input id="pPh" type="tel" value="0712 345 678"></div></div>
+<p><button class="btn mpesa" id="stk">Send M-Pesa prompt</button></p>
+<p class="note" id="stkMsg">You will get a prompt on your phone to enter your M-Pesa PIN.</p></div>
+</div>
+
+<div data-p="doc" hidden>
+<div class="grid">
+<div class="card"><h3>Upload documents</h3><label for="file">Choose files (receipts, bank statements, payslips)</label><input id="file" type="file" multiple><ul id="files" class="note"></ul></div>
+<div class="card"><h3>Sign a document</h3><p class="note">Engagement letter 2027. Draw your signature below.</p><canvas id="sig" width="400" height="140" aria-label="Signature pad"></canvas><p><button class="btn ghost" id="sigClr">Clear</button> <button class="btn" id="sigOk">Sign and save</button></p><div id="signed"></div></div>
+</div></div>
+
+<div data-p="book" hidden>
+<div class="card"><h3>Book an appointment</h3>
+<div class="row"><div><label for="bSv">Service</label><select id="bSv"><option>Tax consultation</option><option>Payroll review</option><option>Year-end accounts</option><option>Company registration</option></select></div><div><label for="bDt">Date</label><input type="date" id="bDt"></div></div>
+<label>Time</label><div class="slots" id="slots"></div>
+<p><button class="btn" id="bk">Confirm booking</button></p><ul id="bookings"></ul></div>
+</div>
+
+<div data-p="ai" hidden>
+<div class="card"><h3>Ask AQUAHUB</h3>
+<div class="chat" id="chat" aria-live="polite"><div class="msg">Hi. Ask me about deadlines, PAYE, VAT, or what documents to bring.</div></div>
+<div style="display:flex;gap:8px"><input id="q" placeholder="Type your question" aria-label="Your question"><button class="btn" id="ask">Send</button></div>
+<p class="note">This demo answers from a short built-in list. A live version sends questions to an AI model through your server.</p></div>
+</div>
+
+<div data-p="rem" hidden>
+<div class="card"><h3>Automatic reminders</h3><div id="rules"></div>
+<label>Preview</label><div class="msg" id="prev"></div></div>
+</div>
+
+<div data-p="adm" hidden>
+<div class="grid" id="admK"></div>
+<div class="card scroll" style="margin-top:14px"><h3>Clients</h3><table><thead><tr><th>Client</th><th>Plan</th><th>Next filing</th><th>Owes (KSh)</th></tr></thead><tbody id="admT"></tbody></table></div>
+</div>
+</div>
+</section>
+
+<footer class="foot"><div><div class="brand"><i></i>AQUA HUB</div><p>Smart accounting and tax solutions for Kenyan businesses. Reliable advice. Better results.</p></div>
+<div><h3>Services</h3><a href="#services">Tax returns</a><a href="#services">Bookkeeping</a><a href="#services">VAT and payroll</a><a href="#services">Advisory</a></div>
+<div><h3>Client portal</h3><a href="#portal">Invoices</a><a href="#portal">Pay with M-Pesa</a><a href="#portal">Documents</a><a href="#portal">Book</a></div>
+<div><h3>Contact</h3><span>+254 700701937</span><a class="wa-link" href="https://wa.me/254700701937" target="_blank" rel="noopener noreferrer">Chat on WhatsApp</a><span>hello@aquahub.co.ke</span><span>Utawala, Nairobi</span><span>Mon to Fri 8:30am to 5:00pm</span><span style="margin-top:8px;font-size:.8rem">Details above are placeholders. A live version needs a server for login, M-Pesa, SMS and AI.</span></div></footer>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<a id="wa" class="wa wa-link" href="https://wa.me/254700701937?text=Hello%20AQUAHUB%2C%20I%20need%20help%20with%20my%20accounts." target="_blank" rel="noopener noreferrer" aria-label="Chat with our accountant on WhatsApp"><svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg><span>Chat with our accountant</span></a>
+<script src="js/app.js"></script>
+</body>
+</html>
