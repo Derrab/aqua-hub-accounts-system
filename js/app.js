@@ -1,5 +1,5 @@
 /* Address of your backend. Change this to your live server address when you deploy. */
-var API_BASE='http://localhost:3000';
+var API_BASE=' https://aqua-hub-accounts-system.onrender.com';
 
 var $=function(s){return document.querySelector(s)};
 function api(p,b){return fetch(API_BASE+p,{method:b?'POST':'GET',headers:{'Content-Type':'application/json'},body:b?JSON.stringify(b):undefined}).then(function(r){return r.json().then(function(j){if(!r.ok){var e=new Error(j.error||'Request failed');e.status=r.status;throw e}return j})})}
